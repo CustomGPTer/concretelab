@@ -1,5 +1,5 @@
-## Concrete Lab 1.0.3
+## Concrete Lab 1.0.4
 
-The first release on torusapps.com. An offline concrete reference, calculator and site record app: 93 technical articles, 27 interactive procedures, nine calculators, pour and delivery records with photos, maturity-based strength estimates with their limits shown, and PDF, CSV and JSON exports. It asks for no permissions at all: no internet, no adverts, no tracking.
+- Full screen: the phone's status and navigation bars are now hidden while you use the app, so you get more room for articles, labs and records. Swipe in from the top or bottom edge to bring them back for a moment.
 
 Download ConcreteLab.apk below, or from https://torusapps.com/concretelab/
